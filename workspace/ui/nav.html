@@ -1,0 +1,30 @@
+<nav>
+    <div id="oa-brand-title" >
+        <!--  -->
+        <div><a href="/"><div id="oa-nav-logo"></div></a></div>
+        <div class="oa-nav-brand"><a href="/">Octave Art</a></div>
+    </div>
+    <div id="oa-auth-container" class="oa-auth-widget">
+        <div class="oa-auth-logged-in" hidden>
+            <div class="oa-auth-user-badge">
+                Bonjour, <strong><span class="oa-auth-first-name"></span> <span
+                        class="oa-auth-last-name"></span></strong>
+                [<span class="oa-auth-role-tag"></span>]
+            </div>
+            <button class="oa-auth-btn oa-auth-logout-btn" id="oa-auth-logout-btn">Déconnexion</button>
+        </div>
+        <div class="oa-auth-logged-out">
+            <form id="oa-auth-login-form">
+                <div id="oa-auth-login-form-container">
+                    <input type="email" id="oa-auth-login-email" required placeholder="Email">
+                    <input type="password" id="oa-auth-login-password" required placeholder="Mot de passe">
+                    <button type="submit" class="oa-auth-connect-btn">Connexion</button>
+                </div>
+                <!-- Le bouton officiel Google pour le professeur -->
+                <button type="button" id="oa-auth-teacher-login-btn">
+                    Connexion Enseignant
+                </button>
+            </form>
+        </div>
+    </div>
+</nav>

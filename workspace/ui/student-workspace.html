@@ -1,0 +1,107 @@
+<div class="oa-workspace-view">
+
+    <!-- Accueil -->
+    <section id="oa-view-home" data-title="Accueil" data-view-panel data-back="à l'accueil">
+        <article class="oa-upcoming-event">
+            <small>Prochain cours</small>
+            <h2></h2>
+            <p></p>
+            <div class="oa-staff-decoration"></div>
+            <span class="oa-note-decoration"></span>
+        </article>
+        <div class="oa-col-view">
+            <div>
+                <h3>À venir</h3>
+                <div class="oa-col-list oa-home-upcoming-events"></div>
+            </div>
+            <div>
+                <h3>À travailler</h3>
+                <div class="oa-col-list oa-home-todo"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feed -->
+    <section id="oa-view-feed" data-title="Suivi des cours" data-view-panel data-back="au suivi des cours" hidden>
+        <h2>Suivi des cours</h2>
+        <div class="oa-course-feed-container"></div>
+    </section>
+
+    <!-- Agenda -->
+    <section id="oa-view-agenda" data-title="Agenda" data-view-panel data-back="à l'agenda" hidden>
+        <h2>Agenda</h2>
+        <div class="oa-col-list oa-agenda-list"></div>
+    </section>
+
+    <!-- Ressources -->
+    <section id="oa-view-ressources" data-title="Ressources musicales" data-view-panel data-back="aux ressources"
+        hidden>
+        <h2>Ressources musicales</h2>
+        <div class="oa-search-bar">
+            <input placeholder="Rechercher" aria-label="Rechercher">
+        </div>
+        <div class="oa-item-list"></div>
+    </section>
+
+
+    <!-- Paramètres -->
+    <section id="oa-view-parameters" data-title="Paramètres" data-view-panel data-back="aux paramètres" hidden>
+        <h2>Paramètres</h2>
+        <div class="oa-item-list">
+            <table id="oa-student-parameter-table" class="oa-form-table">
+                <tr>
+                    <td class="oa-param-table-head">Nom</td>
+                    <td class="oa-param-table-last-name"></td>
+                </tr>
+                <tr>
+                    <td class="oa-param-table-head">Prénom</td>
+                    <td class="oa-param-table-first-name"></td>
+                </tr>
+                <tr>
+                    <td class="oa-param-table-head">Email</td>
+                    <td class="oa-param-table-email"></td>
+                </tr>
+                <tr>
+                    <td class="oa-param-table-head">Création du compte</td>
+                    <td class="oa-param-table-created-at"></td>
+                </tr>
+                <tr>
+                    <td class="oa-param-table-head">Dernière connexion</td>
+                    <td class="oa-param-table-last-login"></td>
+                </tr>
+            </table>
+        </div>
+        <h2>Changer de mot de passe</h2>
+        <div class="oa-item-list">
+            <form id="oa-change-pwd-form">
+                <div>
+                    <label for="old-password">Mot de passe actuel</label>
+                    <input id="oa-change-pwd-current" type="password" required placeholder="Mot de passe actuel"/>
+                </div>
+                <div>
+                    <label for="new-password">Nouveau mot de passe</label>
+                    <input id="oa-change-pwd-new" type="password" required placeholder="Nouveau mot de passe"/>
+                </div>
+                <div>
+                    <label for="confirm-password">Confirmez le mot de passe</label>
+                    <input id="oa-change-pwd-confirm" type="password" required placeholder="Nouveau mot de passe"/>
+                </div>
+                <div>
+                    <button id="oa-change-pwd-submit" type="submit" class="oa-action-btn">Envoyer</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <template id="oa-template-row-item">
+        <div class="oa-row-item">
+            <!-- Event : date. Exercice, morceau & cours : icone -->
+            <div class="oa-item-icon"></div>
+            <div class="oa-item-grow">
+                <b data-f="title"></b>
+                <p data-f="meta"></p>
+            </div>
+        </div>
+    </template>
+
+</div>

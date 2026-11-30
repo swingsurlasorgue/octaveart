@@ -1,0 +1,123 @@
+<div class="oa-workspace-view">
+
+    <section id="oa-view-students" data-title="Gestion des Élèves" data-view-panel data-back="aux étudiants">
+        <div class="oa-col-view">
+            <!-- Formulaire Inscription Élève -->
+            <div>
+                <h3>Inscrire un nouvel élève</h3>
+                <form id="oa-student-form">
+                    <div class="oa-form-group">
+                        <label>Prénom</label>
+                        <input type="text" class="oa-student-firstname" required placeholder="ex: Lucas">
+                    </div>
+                    <div class="oa-form-group">
+                        <label>Nom</label>
+                        <input type="text" class="oa-student-lastname" required placeholder="ex: Bernard">
+                    </div>
+                    <div class="oa-form-group">
+                        <label>Adresse Email</label>
+                        <input type="email" class="oa-student-email" required placeholder="lucas.b@email.com">
+                    </div>
+                    <div class="oa-form-group">
+                        <label>Mot de passe initial (6 car. min)</label>
+                        <input type="password" class="oa-student-password" required minlength="6" placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="oa-action-btn">Créer le compte élève</button>
+                </form>
+            </div>
+            <!-- Liste Dynamique des Élèves -->
+            <div>
+                <h3>Liste de mes élèves inscrits</h3>
+                <ul class="oa-student-list">
+                    <li>Chargement des élèves en cours...</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="oa-view-ressources" data-title="Gestion des ressources" data-view-panel data-back="aux ressources">
+
+    </section>
+
+    <section id="oa-view-agenda" data-title="Planning des cours" data-view-panel data-back="à l'agenda">
+        <h2>Agenda</h2>
+        <div class="oa-col-list">
+            <div class="oa-calendar-toolbar">
+                <button class="oa-action-btn oa-new-evt-btn" type="button">Nouveau</button>
+            </div>
+            <div class="oa-calendar-view"></div>
+        </div>
+
+    </section>
+
+    <template id="oa-template-student-item">
+        <li class="oa-student-item">
+            <span></span>
+            <div>
+                <button type="button" class="oa-action-btn oa-manage-student-button">Gestion</button>
+                <button type="button" class="oa-action-btn oa-delete-student-button">Supprimer</button>
+            </div>
+        </li>
+    </template>
+
+    <template id="oa-template-student-management">
+        <p> Gestion de l'élève <span class="oa-last-name"></span> <span class="oa-first-name"></span></p>
+    </template>
+
+    <template id="oa-template-new-evt">
+        <h1>Nouvel évènement</h1>
+        <form class="oa-new-evt-form">
+            <div class="oa-form-group">
+                <input name="title" type="text" class="oa-evt-form-title" required placeholder="Ajouter un titre">
+            </div>
+            <div class="oa-form-group">
+                <label>Type</label>
+                <select name="type">
+                    <option value="single">Cours particulier</option>
+                    <option value="group">Cours collectif</option>
+                    <option value="trial">Cours d'essai</option>
+                    <option value="other">Autre</option>
+                </select>
+            </div>
+            <div class="oa-form-group">
+                <input name="allday" type="checkbox" class="oa-evt-allday"/>
+                <label>Toute la journée</label>
+            </div>
+            <div class="oa-form-group">
+                <label>Début</label>
+                <input name="start-date" type="date" class="oa-evt-form-date" required>
+                <input name="start-time" type="time" class="oa-evt-form-time" required>
+            </div>
+            <div class="oa-form-group">
+                <label>Fin</label>
+                <input name="end-date" type="date" class="oa-evt-form-date" required>
+                <input name="end-time" type="time" class="oa-evt-form-time" required>
+            </div>
+            <div class="oa-form-group">
+                <label>Adresse</label>
+                <input type="text" name="location" value="Swing sur la Sorgue, 299 Chemin des Arrayes, 84740 Velleron" required>
+            </div>
+            <div class="oa-form-group">
+                <label>Participants</label>
+                <details class="oa-attendees-select">
+                    <summary>Sélectionner des participants...</summary>
+                    <div class="oa-evt-attendees-list dropdown-content">
+                        <!-- nop -->
+                    </div>
+                </details>
+            </div>
+            <div class="oa-form-group">
+                <label>Réccurence</label>
+                <select name="reccuring">
+                    <option value="none">Aucune</option>
+                    <option value="weekly">Toutes les semaines</option>
+                    <option value="biweekly">Toutes les deux semaines</option>
+                    <option value="weekly-no-holidays">Toutes les semaines (hors vacances scolaires)</option>
+                    <option value="biweekly-no-holidays">Toutes les deux semaines (hors vacances scolaires)</option>
+                </select>
+            </div>
+            <button type="submit" class="oa-action-btn">Créer</button>
+        </form>
+    </template>
+
+</div>
