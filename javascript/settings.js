@@ -5,10 +5,8 @@ export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiO
 
 // google auth scopes for administrator
 export const GOOGLE_AUTH_ADMIN_SCOPES = [
-    "email", 
-    "https://www.googleapis.com/auth/youtube", 
-    "https://www.googleapis.com/auth/drive", 
-    "https://www.googleapis.com/auth/calendar"
+    "openid",
+    "email",
 ];
 
 // main calendar for student lecture events
