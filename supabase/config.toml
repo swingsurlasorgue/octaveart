@@ -414,57 +414,92 @@ enabled = true
 # and column/key alignment. Set to "null" to emit raw, unformatted SQL.
 # format_options = "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":180,\"commaStyle\":\"trailing\"}"
 
-[functions.get-youtube-playlist]
-enabled = true
-verify_jwt = false
-import_map = "./functions/get-youtube-playlist/deno.json"
-# Uncomment to specify a custom file path to the entrypoint.
-# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/get-youtube-playlist/index.ts"
-# Specifies static files to be bundled with the function. Supports glob patterns.
-# For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/get-youtube-playlist/*.html" ]
 
-[functions.get-irealpro-folder]
-enabled = true
-verify_jwt = false
-import_map = "./functions/get-irealpro-folder/deno.json"
-# Uncomment to specify a custom file path to the entrypoint.
-# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/get-irealpro-folder/index.ts"
-# Specifies static files to be bundled with the function. Supports glob patterns.
-# For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/get-irealpro-folder/*.html" ]
 
-[functions.get-audio-folder]
+[functions.get-secure-drive-file]
 enabled = true
 verify_jwt = false
-import_map = "./functions/get-audio-folder/deno.json"
+import_map = "./functions/get-secure-drive-file/deno.json"
 # Uncomment to specify a custom file path to the entrypoint.
 # Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/get-audio-folder/index.ts"
+entrypoint = "./functions/get-secure-drive-file/index.ts"
 # Specifies static files to be bundled with the function. Supports glob patterns.
 # For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/get-audio-folder/*.html" ]
+# static_files = [ "./functions/get-secure-drive-file/*.html" ]
 
-[functions.get-youtube-channels-playlists]
+[functions.create-secure-drive-file]
 enabled = true
 verify_jwt = false
-import_map = "./functions/get-youtube-channels-playlists/deno.json"
+import_map = "./functions/create-secure-drive-file/deno.json"
 # Uncomment to specify a custom file path to the entrypoint.
 # Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/get-youtube-channels-playlists/index.ts"
+entrypoint = "./functions/create-secure-drive-file/index.ts"
 # Specifies static files to be bundled with the function. Supports glob patterns.
 # For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/get-youtube-channels-playlists/*.html" ]
+# static_files = [ "./functions/create-secure-drive-file/*.html" ]
 
-[functions.get-partitions-folder]
+[functions.create-student]
 enabled = true
 verify_jwt = false
-import_map = "./functions/get-partitions-folder/deno.json"
+import_map = "./functions/create-student/deno.json"
 # Uncomment to specify a custom file path to the entrypoint.
 # Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/get-partitions-folder/index.ts"
+entrypoint = "./functions/create-student/index.ts"
 # Specifies static files to be bundled with the function. Supports glob patterns.
 # For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/get-partitions-folder/*.html" ]
+# static_files = [ "./functions/create-student/*.html" ]
+
+[functions.copy-secure-drive-file]
+enabled = true
+verify_jwt = false
+import_map = "./functions/copy-secure-drive-file/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/copy-secure-drive-file/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/copy-secure-drive-file/*.html" ]
+
+[functions.get-secure-drive-file-by-name]
+enabled = true
+verify_jwt = false
+import_map = "./functions/get-secure-drive-file-by-name/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/get-secure-drive-file-by-name/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/get-secure-drive-file-by-name/*.html" ]
+
+[functions.google-token]
+enabled = true
+verify_jwt = false
+import_map = "./functions/google-token/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/google-token/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/google-token/*.html" ]
+
+[functions.get-secure-student-agenda]
+enabled = true
+verify_jwt = false
+import_map = "./functions/get-secure-student-agenda/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/get-secure-student-agenda/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/get-secure-student-agenda/*.html" ]
+
+[functions.create-calendar-event]
+enabled = true
+verify_jwt = false
+import_map = "./functions/create-calendar-event/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/create-calendar-event/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/create-calendar-event/*.html" ]
