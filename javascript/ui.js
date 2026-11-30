@@ -132,7 +132,6 @@ export class Ui {
 
     async _renderAdmin(container) {
         await this._checkAdminSecurity();
-        await Tools.automaticGoogleTokenUpdate();
         document.OctaveArt.workspace = document.OctaveArt.workspace || new Workspace.AdminWorkspace();
         await this._renderNav(container);
         await this._setupWorkspace(container);

@@ -4,13 +4,6 @@ import * as TemplateMgr from "./template-manager.js";
 import * as Ui from "./ui.js";
 import * as Auth from "./auth.js";
 
-async function initCalendar() {
-  await new Promise(r => gapi.load("client", r));
-  await gapi.client.init({
-    discoveryDocs: ["https://www.googleapis.com/discovery/v1/apis/calendar/v3/rest"]
-  });
-  gapi.client.setToken({ access_token: sessionStorage.getItem("google_token") });
-}
 
 async function initializeOctaveArt() {
     const fontAwesomeSheet = new CSSStyleSheet();
@@ -35,7 +28,7 @@ async function initializeOctaveArt() {
         TemplateMgr.templateManager();
 
     document.OctaveArt.templates.loadTemplateFile(
-        `/workspace/templates/alphatab.html`
+        `../workspace/templates/alphatab.html`
     );
 
     // Initialize authentication
@@ -56,9 +49,6 @@ async function initializeOctaveArt() {
     document.OctaveArt.ui =
         document.OctaveArt.ui ||
         new Ui.Ui();
-
-    // Initialize Google Calendar API
-    await initCalendar();
 
     // Load UI
     await document.OctaveArt.ui.load(document.body);

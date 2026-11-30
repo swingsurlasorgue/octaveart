@@ -202,9 +202,8 @@ export class AdminWorkspace extends Workspace {
                 }
             }
         };
-        this._setup(params).then(() => {
-            this.setupUi();
-
+        this._setup(params).then(async () => {
+            await this.setupUi();
             this.fetchStudents();
         });
     }
