@@ -1,0 +1,191 @@
+<div class="oa-page-container">
+    <h1>Titre du cours</h1>
+
+    <p>
+        Texte d'intro avec des <strong>mots mis en avant</strong>.
+    </p>
+
+    <h2>Titre de section du cours</h2>
+    <p>
+        L'ensemble des notes naturelles sans altération sont espacés de la manière suivante :
+
+        <!-- Exemple de Bloc INFO -->
+        <div class="oa-block oa-info">
+            <p>
+                Texte informatif !
+            </p>
+        </div>
+
+        <!-- Exemple de Bloc WARNING -->
+        <div class="oa-block oa-warning">
+            <p>
+                Texte attention !!
+            </p>
+        </div>
+
+        Ici la suite du cours
+        <oa-drive-img class="diatonic-scale" fileid="1x5GbpXD5nWChMUt4vt9mYfgU5zzApZn4"></oa-drive-img>
+    </p>
+
+    <h2>Autre titre de section du cours</h2>
+    <p>
+        Un intervalle est dit harmonique lorsque les deux notes sont jouées ensemble.
+        De même, lorsque ces deux notes sont jouées l'une après l'autre, ont dit que
+        l'intervalle est mélodique.
+    </p>
+
+    <h3>Fichier Guitar Pro</h3>
+    <!-- Exemple de comment inclure un fichier guitar pro dans le cours -->
+    <oa-gp-file fileid="1rqrrNVMXRfHiKZfBiClzO4Q3Fkm0WoTN" templateid="oa-minimal-sheet-player"></oa-gp-file>
+
+
+    <h3>Fichier PDF</h3>
+    <!-- Exemple de comment inclure un fichier PDF dans le cours -->
+    <oa-pdf-file fileid="1NVW7FMMvBZJDJqUjdu16SIF9jTvcUHWU"></oa-pdf-file>
+
+    <h3>Accords</h3>
+    <div class="oa-chord-row">
+        <oa-chord label="C majeur" fingering="3-3-2-0-1-0" nfrets="4"></oa-chord>
+        <oa-chord label="F majeur" fingering="n-3-3-2-n-n" barre="1,6,1"></oa-chord>
+        <oa-chord label="F7M" position="2" fingering="x-x-3-5-5-5" barre="5,3,1"></oa-chord>
+    </div>
+
+
+    <h3>Widget liste d'accords</h3>
+    <div class="oa-chord-widget">
+        <div class="oa-chord-grid">
+            <div class="oa-chord-entry">
+                <oa-chord label="C" fingering="3-3-2-0-1-0" nfrets="4"></oa-chord>
+                <ul class="oa-chord-alternatives">
+                    <oa-chord label="C" position="2" fingering="n-3-5-5-5-5" barre="3,5,1" nfrets="4"></oa-chord>
+                </ul>
+            </div>
+            <div class="oa-chord-entry">
+                <oa-chord label="Am" fingering="x-0-2-2-1-0" nfrets="4"></oa-chord>
+                <ul class="oa-chord-alternatives">
+                    <oa-chord label="Am7" position="1" fingering="x-0-2-0-1-0" nfrets="4"></oa-chord>
+                </ul>
+            </div>
+            <div class="oa-chord-entry">
+                <oa-chord label="F" fingering="n-3-3-2-n-n" barre="1,6,1" nfrets="4"></oa-chord>
+                <ul class="oa-chord-alternatives">
+                    <oa-chord label="F7M" position="3" fingering="x-x-3-5-6-5" nfrets="4"></oa-chord>
+                </ul>
+            </div>
+            <div class="oa-chord-entry">
+                <oa-chord label="Dm" fingering="x-x-0-2-3-1" nfrets="4"></oa-chord>
+            </div>
+            <div class="oa-chord-entry">
+                <oa-chord label="G" fingering="3-2-0-0-0-3" nfrets="4"></oa-chord>
+                <ul class="oa-chord-alternatives">
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" position="3" fingering="n-5-5-4-n-n" barre="3,6,1" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                    <oa-chord label="G" fingering="3-2-0-0-3-3" nfrets="4"></oa-chord>
+                </ul>
+            </div>
+        </div>
+        <dialog class="oa-chord-panel" aria-labelledby="panel-title">
+            <div class="oa-panel-head">
+                <h2 class="oa-panel-title"></h2>
+                <button class="oa-chord-panel-close" type="button">Fermer</button>
+            </div>
+            <div class="oa-chord-variants"></div>
+        </dialog>
+    </div>
+
+
+    <h3>Image Drive (floating)</h3>
+    <div class="oa-img-wrap-right">
+        <oa-drive-img class="django-img" fileid="11WNEb-Hxa6EZG4e8BXmbo7BTD9toGuNr"></oa-drive-img>
+        <p>
+            Du texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et         plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et 
+            plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et plein de texte et
+        </p>
+    </div>
+
+    <div class="oa-youtube-player">
+        <ul>
+            <li><a href="wLjG8L4nnh4">All of me - Django Reinhardt</a></li>
+            <li><a href="lZBcTurnFAo">Black Orpheus (Manhã de Carnaval) : Melody</a></li>
+            <li><a href="3yv4kIVo7uk">Metheny</a></li>
+            <li><a href="qyOFmR5Om-4">Toto</a></li>
+            <li><a href="bOSfGit3xVk">Toto</a></li>
+            <li><a href="Xz7wuKrJTfw">Toto</a></li>
+            <li><a href="tiiYPpr60cg">Toto</a></li>
+            <li><a href="gXdybz5jpXg">Toto</a></li>
+            <li><a href="77ZFxkylmDo">Toto</a></li>
+            <li><a href="nF1hKIo4aUs">Toto</a></li>
+            <li><a href="Db3dHajCRRY">Toto</a></li>
+            <li><a href="pgcavRIKTbA">Toto</a></li>
+            <li><a href="Yzn4nOsaLmg">Toto</a></li>
+            <li><a href="07DGCYdRlXc">Toto</a></li>
+            <li><a href="REUW5sks78I">Toto</a></li>
+            <li><a href="iarTYQaNPU8">Toto dernier</a></li>
+
+        </ul>
+    </div>
+
+    <style>
+        .oa-img-wrap-right {
+            overflow: auto;
+        }
+        .oa-img-wrap-right p {
+            text-align: justify;
+            hyphens: auto;
+        }
+        .django-img img {
+            height: auto;
+            float: right;
+            width: 20%;
+            padding: 10px 20px;
+            align-self: center;
+        }
+        .diatonic-scale {
+            align-self: center;
+            width: 80%;
+        }
+        .diatonic-scale img {
+            align-self: center;
+            width: 100%;
+        }
+
+    </style>
+
+</div>
