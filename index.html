@@ -4,37 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Octave Art - Espace Pédagogique</title>
+    <title>Octave Art</title>
 
     <!-- 1. Chargement obligatoire du SDK Supabase local (Aucune dépendance internet externe) -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.min.js"></script>
 
     <!-- 2. Chargement de votre logique d'authentification nettoyée -->
     <link rel="stylesheet" href="./style/octave-art.css">
-    <script type="module" src="./javascript/octave-art.js"></script>
+    <script src="/javascript/octave-art.js"></script>
+    <script src="/javascript/cookies.js" defer></script>
 </head>
 
 <body>
-    <!-- Top Navigation Bar with Dynamic Auth Widget -->
-    <nav>
-        <div class="nav-brand">Octave Art</div>
-        <div id="oa-auth-container" class="oa-auth-widget"></div>
-    </nav>
-
-    <div class="container">
-        <!-- Presentation Section -->
-        <section class="intro-section">
-            <h2>Bienvenue sur votre espace d'apprentissage</h2>
-            <p>
-                <strong>Octave Art</strong> est une plateforme dédiée à mes élèves. Vous y trouverez,
-                au fur et à mesure de votre progression, l'ensemble des ressources nécessaires à vos cours :
-                partitions PDF, playlists de travail, exercices interactifs Soundslice et enregistrements audio.
-            </p>
-            <p>Connectez-vous en haut à droite avec les identifiants fournis par votre professeur pour accéder à votre
-                espace personnalisé.</p>
-        </section>
-    </div>
-
 </body>
 
 </html>
