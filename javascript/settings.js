@@ -32,7 +32,7 @@ export const GOOGLE_DRIVE_FOLDERS = {
 export const GOOGLE_DRIVE_AUDIOS_FOLDER = "1tP8F7hajSS2v8Uz9OS5KiX37r8vkiL8Z";
 export const GOOGLE_DRIVE_PARTITIONS_FOLDER = "152GjsrLUjjN1syUM1YQp0cACXmL6VxZe";
 
-export const URL_DEPLOY = "https://www.swingsurlasorgue.fr/octaveart";
+export const URL_DEPLOY = "https://www.octaveart.swingsurlasorgue.fr";
 
 export const ROUTES = {
     home: '/index.html',
@@ -51,7 +51,7 @@ export function getRoot () {
     }
     else if(window.location.href.startsWith(URL_DEPLOY)) {
         console.log("Environnement de prod !");
-        return "/octaveart/";
+        return "/";
     }
     else {
         console.error("Environnement de déploiement inconnu !");
