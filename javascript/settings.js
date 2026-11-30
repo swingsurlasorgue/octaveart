@@ -82,6 +82,7 @@ export function getPageName () {
 
 export function getPageLabel() {
     const page = getPageName();
+    console.log("page name : ", page);
     return Object.keys(ROUTES).find(key => ROUTES[key] === page);
 }
 
