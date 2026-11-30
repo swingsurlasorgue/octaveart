@@ -1,7 +1,7 @@
 
 import * as Workspace from "./workspace.js";
 import * as Tools from "./tools.js";
-import { Settings } from "./alphaTab/alphaTab.core.mjs";
+import { Settings } from "./settings.js";
 
 
 export class Ui {
