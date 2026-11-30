@@ -1,0 +1,28 @@
+
+
+#oa-footer {
+    display: grid;
+    grid-auto-flow: column;
+    border-top: 1px solid var(--line);
+}
+
+#oa-footer > * {
+    padding: 30px 0;
+    text-align: center;
+}
+
+
+#oa-footer .oa-footer-logo {
+    display: inline-block;
+    width: 150px;
+    aspect-ratio: 313 / 98;
+    background-image: var(--app-logo);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#oa-footer span {
+    display: block;
+    padding: 5px 0;
+}

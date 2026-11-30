@@ -1,0 +1,116 @@
+
+
+
+/* Navigation Bar & Auth Widget */
+nav {
+    background-color: var(--pan);
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+
+#oa-brand-title {
+    position: relative;
+}
+
+.oa-nav-brand {
+    min-width: max-content;
+    padding-left: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.oa-nav-brand a {
+    text-decoration: none;
+}
+
+#oa-brand-title > div {
+    display: inline-block;
+    /*  */
+}
+
+#oa-nav-logo {
+    height: 70px;
+    aspect-ratio: 400 / 400;
+    background-image: var(--app-logo);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#oa-auth-login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+}
+
+#oa-auth-login-form-container {
+    display: flex;
+    gap: 8px;
+}
+
+#oa-auth-teacher-login-btn {
+    padding: 6px 12px;
+    background-color: var(--acc);
+    color: var(--mute);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.oa-auth-widget > div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.oa-auth-widget input {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.oa-auth-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.oa-auth-logout-btn {
+    background-color: var(--ko);
+    transition: background-color 0.2s ease;
+}
+
+.oa-auth-logout-btn:hover {
+    background-color: oklch(from var(--ko) calc(l - 0.12) c h);
+}
+
+.oa-auth-user-badge {
+    font-size: 14px;
+    background: var(--mute);
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.oa-auth-role-tag {
+    font-weight: bold;
+    color: var(--gold);
+}

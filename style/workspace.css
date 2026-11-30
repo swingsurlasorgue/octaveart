@@ -1,0 +1,461 @@
+#oa-workspace {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.5 system-ui, sans-serif;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    min-height: 100vh
+}
+
+#oa-workspace-menu {
+    background: var(--pan);
+    border-right: 1px solid var(--line);
+    padding: 24px 14px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+#oa-workspace-menu h2 {
+    display: block;
+    padding: 0 10px 20px;
+    color: var(--ink);
+}
+
+#oa-workspace-menu button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: 0;
+    color: var(--mute);
+    font: inherit;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+#oa-workspace-menu button[aria-current=true] {
+    background: var(--acc);
+    color: var(--on);
+    font-weight: 600
+}
+
+#oa-workspace-menu button:hover:not([aria-current=true]) {
+    background: var(--bg)
+}
+
+#oa-workspace button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px
+}
+
+.oa-workspace-view {
+    margin: 20px;
+    padding: 0;
+    width: auto;
+}
+
+.oa-workspace-view h2 {
+    margin-bottom: 20px
+}
+
+
+.oa-form-group {
+    margin-bottom: 5px;
+}
+
+
+
+.oa-form-group label {
+    display: inline;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.oa-form-group input,
+.oa-form-group select {
+    display: inline;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+    /* width: min-content; */
+}
+
+.oa-action-btn {
+    padding: 8px 10px;
+    background-color: var(--ok);
+    color: var(--ink);
+    border: 2px solid var(--ring);
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.oa-action-btn:hover {
+    background-image: linear-gradient(rgb(0 0 0 / 0.15), rgb(0 0 0 / 0.15)) !important;
+}
+
+/* Student & Resource Lists Styling */
+.oa-student-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.oa-student-item {
+    display: flex;
+    text-justify: space-between;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 10px;
+    background: var(--pan);
+    color: var(--mute);
+    border-radius: 4px;
+    border-left: 4px solid var(--acc);
+}
+
+.oa-student-item>span {
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.oa-student-item>div {
+    display: flex;
+    gap: 8px;
+}
+
+.oa-manage-student-button {
+    width: auto;
+    padding: 8px 16px;
+    font-size: 14px;
+    background-color: var(--pan);
+    border-color: var(--ring);
+    margin: 0;
+}
+
+.oa-delete-student-button {
+    width: auto;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: var(--ko);
+    margin: 0;
+}
+
+.oa-manage-student-button:hover {
+    background-image: linear-gradient(rgb(0 0 0 / 0.15), rgb(0 0 0 / 0.15)) !important;
+}
+
+
+.oa-delete-student-button:hover {
+    background-image: linear-gradient(rgb(0 0 0 / 0.15), rgb(0 0 0 / 0.15)) !important;
+}
+
+
+
+.oa-upcoming-event {
+    background: var(--pan);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 28px
+}
+
+.oa-upcoming-event h2 {
+    font-size: 32px;
+    margin: 0
+}
+
+.oa-upcoming-event p {
+    margin: 4px 0;
+    color: var(--mute)
+}
+
+.oa-staff-decoration {
+    height: 41px;
+    margin-top: 18px;
+    background: repeating-linear-gradient(to bottom, var(--ink) 0 1px, transparent 1px 10px);
+    opacity: .35
+}
+
+.oa-note-decoration {
+    position: absolute;
+    right: 48px;
+    top: 42px;
+    width: 20px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--acc);
+    transform: rotate(-20deg)
+}
+
+.oa-col-view {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+}
+
+.oa-col-view > * {
+    padding: 0 30px;
+}
+
+.oa-col-view h3 {
+    margin-bottom: 10px;
+    font-size: 19px
+}
+
+.oa-col-list {
+    display: grid;
+    gap: 8px
+}
+
+.oa-row-item {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    background: var(--pan);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    color: inherit
+}
+
+.oa-back {
+    background-color: transparent;
+    border: 0;
+    cursor: pointer
+}
+
+table.oa-form-table {
+    width: 100%;
+}
+
+table.oa-form-table td {
+    padding: 10px 0;
+}
+
+table.oa-form-table tr th:first-child,
+table.oa-form-table tr td:first-child {
+    width: 250px;
+    word-break: break-all;
+    font-weight: bold;
+}
+
+
+#oa-change-pwd-form > div {
+    padding: 10px 0;
+}
+
+#oa-change-pwd-form label {
+    display: inline-block;
+    width: 250px;
+}
+
+/* Deprecated : use .oa-calendar-view */
+.oa-agenda-list {
+    height: 90vh;
+}
+
+
+.oa-new-evt-btn {
+    background-color: var(--acc);
+}
+
+.oa-new-evt-form {
+    width: 50%;
+    min-width: 600px;
+}
+
+
+.oa-new-evt-form input {
+    display: inline-block;
+    margin: 2px 0;
+    /* width: 100%; */
+}
+
+.oa-new-evt-form input[name="title"] {
+    font-weight: bold;
+    width: 100%;
+    margin-bottom: 10px !important;
+}
+
+.oa-new-evt-form select[name="type"] {
+    width: 200px;
+}
+
+.oa-new-evt-form input[name="location"] {
+    width: calc(100% - 205px);
+    box-sizing: border-box;
+}
+
+
+.oa-new-evt-form input[type='checkbox'] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.oa-new-evt-form input[type='checkbox'] + label {
+    width: auto;
+}
+
+.oa-new-evt-form label {
+    display: inline-block;
+    width: 200px;
+}
+
+.oa-new-evt-form h3 {
+    margin: 3px 0;
+}
+
+
+
+.oa-evt-form-date {
+    width: 200px;
+}
+.oa-evt-form-time {
+    width: 150px;
+}
+
+
+.oa-attendees-select {
+    display: inline-block;
+    width: calc(100% - 205px);
+    position: relative;
+    vertical-align: middle;
+    box-sizing: border-box;
+}
+
+/* Bouton principal qui ressemble à un input/select */
+.oa-attendees-select summary {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: inherit;
+  cursor: pointer;
+  user-select: none;
+  list-style: none; /* Masque la flèche par défaut sur Firefox */
+}
+
+/* Masque la flèche par défaut sur Chrome/Safari */
+.oa-attendees-select summary::-webkit-details-marker {
+  display: none;
+}
+
+.oa-attendees-select summary::after {
+  content: "▾";
+  float: right;
+  color: #555;
+}
+
+/* Liste déroulante qui flotte par-dessus le reste du formulaire */
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 180px;       /* Active le défilement s'il y a beaucoup de choix */
+  overflow-y: auto;
+  background-color: var(--bg);
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 100;            /* Passe au-dessus des autres champs */
+  box-sizing: border-box;
+}
+
+/* Chaque ligne de case à cocher */
+.oa-attendee-item {
+  display: block !important;
+  width: 100% !important;
+  padding: 6px 10px;
+  margin: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.oa-attendee-item:hover {
+    background-color: var(--acc);
+}
+
+.oa-attendee-item:has(input:checked) {
+    background-color: var(--mute);
+}
+
+.oa-attendee-item input[type="checkbox"] {
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+
+
+
+.oa-calendar-view {
+    height: 90vh;
+}
+
+.evt-past :not(.oa-evt-btn) {
+  opacity: 0.75;
+  filter: grayscale(1);
+}
+
+.oa-next-event {
+  border-top: 6px solid var(--acc);                      /* la barre épaisse, sur toute la largeur */
+  background: color-mix(in srgb, var(--acc) 14%, white); /* fond mis en valeur */
+  font-weight: 600;
+}
+
+.oa-evt-location {
+    display: block; 
+    margin-top: 2px;
+    font-weight: 400;
+    font-size: 0.9em;
+    opacity: 0.7;
+    color: black;
+    text-decoration: none;
+}
+
+.oa-evt-attendees {
+    display: block; 
+    margin: 2px 0;
+    font-weight: 400;
+    font-size: 0.9em;
+    opacity: 0.7;
+    color: black;
+}
+
+.oa-evt-attendees > span {
+    text-decoration: underline;
+}
+
+.oa-evt-btn {
+  margin-left: auto;          /* poussé à droite de la ligne */
+  margin-right: 10px;
+  padding: 4px 10px;
+  border: 1px solid var(--acc);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--acc);
+  cursor: pointer;
+}
+.oa-evt-btn:hover { 
+    background: var(--acc); 
+    color: #fff; 
+}
+
+
+
+

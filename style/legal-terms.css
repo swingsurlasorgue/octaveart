@@ -1,0 +1,74 @@
+.oa-legal-terms-section {
+    flex: 1;
+    padding: 0 5vw;
+    margin-top: 30px;
+}
+
+.oa-legal-terms-section h1 {
+    margin: 0 0 .4rem;
+}
+
+.oa-last-update {
+    color: var(--mute);
+    font: .9rem/1.4 system-ui, sans-serif;
+    margin: 0 0 2rem;
+}
+
+.oa-legal-terms-section h2 {
+    margin: 2.6rem 0 .8rem;
+    padding-left: .8rem;
+    border-left: 4px solid var(--acc);
+}
+
+.oa-legal-terms-section h3 {
+    margin: 1.6rem 0 .4rem
+}
+
+
+.oa-legal-terms-section .oa-table-scroll {
+    overflow-x: auto;
+    margin: 0 0 1.2rem;
+    border: 1px solid var(--line);
+    background: var(--pan)
+}
+
+.oa-legal-terms-section table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 34rem;
+    font-size: .97rem;
+    line-height: 1.55
+}
+
+.oa-legal-terms-section th,
+.oa-legal-terms-section td {
+    text-align: left;
+    vertical-align: top;
+    padding: .65rem .8rem;
+    border-bottom: 1px solid var(--line)
+}
+
+.oa-legal-terms-section th {
+    color: var(--mute)
+}
+
+.oa-legal-terms-section tr:last-child td {
+    border-bottom: 0
+}
+
+.oa-legal-terms-section dl {
+    display: grid;
+    grid-template-columns: minmax(9rem, max-content) 1fr;
+    gap: .5rem 1.5rem;
+    background: var(--pan);
+    border: 1px solid var(--line);
+    padding: 1rem 1.25rem
+}
+
+.oa-legal-terms-section dt {
+    color: var(--mute)
+}
+
+.oa-legal-terms-section dd {
+    margin: 0
+}
