@@ -1,0 +1,126 @@
+<template id="oa-minimal-sheet-player">
+  <style type="text/css">
+    @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css");
+
+    .at-wrap {
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: row;
+      gap: 15px;
+      align-items: center;
+      position: relative;
+    }
+
+    .at-content {
+      flex: 1;
+      min-width: 0;
+      height: fit-content;
+    }
+
+    .at-viewport {
+      width: 100%;
+      overflow-y: auto;
+      padding-right: 20px;
+      height: fit-content;
+    }
+
+    .at-controls {
+      width: 3vw;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      /* Aligne les boutons du haut vers le bas */
+      align-items: center;
+      /* Centre les boutons horizontalement */
+      gap: 0px;
+      /* Espace entre les deux boutons */
+    }
+
+    .at-controls button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      /* Dimensions fixes pour faire de beaux cercles ou carrés identiques */
+      width: 45px;
+      height: 45px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background-color : transparent;
+      color: #aa3a3a;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    /* Taille de l'icône Font Awesome à l'intérieur */
+    .at-controls button i {
+      font-size: 30px;
+    }
+
+    /* Effet au clic (Active) */
+    .at-controls button:hover:active {
+      transform: translateY(0);
+      /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+    }
+    /* Effet au survol (Hover) */
+    .at-controls button:hover {
+      /* background-color: #333333; */
+      color: #b3b3b3;
+      transform: translateY(-2px);
+      /* Léger effet de soulèvement */
+      /* box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); */
+    }
+
+.at-cursor-bar {
+  /* Defines the color of the bar background when a bar is played */
+  background: none;
+}
+
+.at-cursor-bar.at-playing {
+  /* Defines the color of the bar background when a bar is played */
+  background: rgb(252, 173, 173, 0.25);
+}
+
+.at-cursor-beat {
+  /* Defines the beat cursor */
+  background: none;
+  width: 3px;
+}
+
+.at-cursor-beat.at-playing {
+  /* Defines the beat cursor */
+  background: #aa3a3a;
+  width: 3px;
+}
+
+.at-highlight * {
+  /* Defines the color of the music symbols when they are being played (svg) */
+  fill: #aa3a3a;
+  stroke: #aa3a3a;
+}
+
+
+  </style>
+  <div class="at-wrap">
+    <div class="at-controls">
+      <button type="button" class="at-play-btn">
+        <i class="fa-solid fa-circle-play"></i>
+      </button>
+      <button type="button" class="at-stop-btn">
+        <i class="fa-solid fa-circle-stop"></i>
+      </button>
+    </div>
+    <div class="at-content">
+      <div class="at-viewport">
+        <!-- Viewport will scroll, at-main will contain music sheet -->
+        <div class="at-main"></div>
+      </div>
+    </div>
+    <script>
+      
+
+    </script>
+  </div>
+</template>
