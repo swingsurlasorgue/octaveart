@@ -68,7 +68,7 @@ export function getPageName () {
     }
     else if(window.location.href.startsWith(URL_DEPLOY)) {
         console.log("Environnement de prod !");
-        const ref = window.location.href.substring(URL_DEPLOY.length);
+        const ref = window.location.href.substring(URL_DEPLOY.length).split('#')[0];
         if(ref === '/') {
             return '/index.html';
         }
